@@ -91,7 +91,7 @@ def final(data, selo):
     d.text((80, 620), "NBA todo dia,", font=f(SORA, 84), fill=BRANCO, anchor="lt")
     d.text((80, 730), "em português.", font=f(SORA, 84), fill=AMBAR, anchor="lt")
     d.rounded_rectangle([80, 900, W - 80, 1080], 28, fill=AMBAR)
-    d.text((124, 990), "Siga @ronamagic", font=f(SORA, 64), fill=AZUL, anchor="lm")
+    d.text((124, 990), "Siga a RonaMagic", font=f(SORA, 64), fill=AZUL, anchor="lm")
     d.text((80, 1160), "Vai a Orlando? Ingressos do Orlando Magic", font=f(IR, 40), fill=PRATA, anchor="lt")
     d.text((80, 1218), "com atendimento em português.", font=f(IR, 40), fill=PRATA, anchor="lt")
     d.text((80, 1300), "WhatsApp +1 (407) 409-6253", font=f(IB, 44), fill=BRANCO, anchor="lt")
