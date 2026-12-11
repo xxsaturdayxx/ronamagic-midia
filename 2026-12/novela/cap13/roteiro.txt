@@ -1,0 +1,24 @@
+Roteiro aprovado (texto enviado à voz Rod, eleven_v4).
+
+[TELA 01]
+A Carol aceitou o preço e pagou. Dias depois, chegou um aviso: o lugar exato que ela tinha visto foi vendido.
+
+[TELA 02]
+O Marcos entrou em pânico: eu sabia! A Ana pediu calma e foi ler a regra.
+
+[TELA 03]
+O lugar que aparece na consulta é só o que estava livre naquela hora. Não é uma reserva.
+
+[TELA 04]
+Se ele for vendido, a equipe escolhe o mais próximo, no mesmo nível ou numa seção vizinha, por preço igual ou menor, e avisa.
+
+[TELA 05]
+Se não houver nada assim, eles perguntam antes de comprar. E se nenhuma opção servir, o dinheiro volta inteiro.
+
+[TELA 06]
+O lugar novo ficou na seção ao lado. O Marcos não comentou. Três a um, de novo.
+
+[TELA 07]
+A Carol nem lembra mais do lugar antigo. No próximo capítulo: o ingresso chega... e o Marcos procura o papel.
+
+FIM

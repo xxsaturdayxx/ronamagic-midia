@@ -1,0 +1,45 @@
+{
+  "capitulo": 11,
+  "narracao": "../narracao/narracao-final.mp3",
+  "duracao": 47.29,
+  "saida": "familia-silva-cap11.mp4",
+  "telas": [
+    {
+      "imagem": "../telas/01.jpg",
+      "inicio": 0.0,
+      "legenda": "Que jogo a Carol escolhe?"
+    },
+    {
+      "imagem": "../telas/02.jpg",
+      "inicio": 5.27,
+      "legenda": "Marcos: o time mais famoso"
+    },
+    {
+      "imagem": "../telas/03.jpg",
+      "inicio": 12.3,
+      "legenda": "Dez. e jan.: domingo às 18h"
+    },
+    {
+      "imagem": "../telas/04.jpg",
+      "inicio": 18.57,
+      "legenda": "Outros dias: às 19h"
+    },
+    {
+      "imagem": "../telas/05.jpg",
+      "inicio": 25.38,
+      "legenda": "Dia, horário e adversário"
+    },
+    {
+      "imagem": "../telas/06.jpg",
+      "inicio": 31.71,
+      "legenda": "Três a um, de novo"
+    },
+    {
+      "imagem": "../telas/07.jpg",
+      "inicio": 37.23,
+      "legenda": "O Marcos e o cartão"
+    }
+  ],
+  "final_inicio": 41.55,
+  "legenda_final": "Capítulo 12: pagar antes?"
+}

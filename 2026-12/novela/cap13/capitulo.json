@@ -1,0 +1,45 @@
+{
+  "capitulo": 13,
+  "narracao": "../narracao/narracao-final.mp3",
+  "duracao": 50.4,
+  "saida": "familia-silva-cap13.mp4",
+  "telas": [
+    {
+      "imagem": "../telas/01.jpg",
+      "inicio": 0.0,
+      "legenda": "O lugar foi vendido"
+    },
+    {
+      "imagem": "../telas/02.jpg",
+      "inicio": 7.84,
+      "legenda": "Calma, Marcos"
+    },
+    {
+      "imagem": "../telas/03.jpg",
+      "inicio": 13.97,
+      "legenda": "Lugar da consulta não é reserva"
+    },
+    {
+      "imagem": "../telas/04.jpg",
+      "inicio": 19.81,
+      "legenda": "Troca: o lugar mais próximo"
+    },
+    {
+      "imagem": "../telas/05.jpg",
+      "inicio": 28.18,
+      "legenda": "Sem opção? Dinheiro de volta"
+    },
+    {
+      "imagem": "../telas/06.jpg",
+      "inicio": 35.56,
+      "legenda": "Três a um, de novo"
+    },
+    {
+      "imagem": "../telas/07.jpg",
+      "inicio": 41.52,
+      "legenda": "Lugar novo, tudo certo"
+    }
+  ],
+  "final_inicio": 44.41,
+  "legenda_final": "Capítulo 14: cadê o papel?"
+}

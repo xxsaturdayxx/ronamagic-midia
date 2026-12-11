@@ -1,0 +1,45 @@
+{
+  "capitulo": 14,
+  "narracao": "../narracao/narracao-final.mp3",
+  "duracao": 43.37,
+  "saida": "familia-silva-cap14.mp4",
+  "telas": [
+    {
+      "imagem": "../telas/01.jpg",
+      "inicio": 0.0,
+      "legenda": "Cadê o ingresso de papel?"
+    },
+    {
+      "imagem": "../telas/02.jpg",
+      "inicio": 6.1,
+      "legenda": "Ingresso da NBA é digital"
+    },
+    {
+      "imagem": "../telas/03.jpg",
+      "inicio": 12.51,
+      "legenda": "Chega no e-mail do pedido"
+    },
+    {
+      "imagem": "../telas/04.jpg",
+      "inicio": 18.7,
+      "legenda": "Configure o app no hotel"
+    },
+    {
+      "imagem": "../telas/05.jpg",
+      "inicio": 26.66,
+      "legenda": "Celular carregado e documento"
+    },
+    {
+      "imagem": "../telas/06.jpg",
+      "inicio": 31.85,
+      "legenda": "Três a um, de novo"
+    },
+    {
+      "imagem": "../telas/07.jpg",
+      "inicio": 36.35,
+      "legenda": "Agora, a viagem"
+    }
+  ],
+  "final_inicio": 38.42,
+  "legenda_final": "Capítulo 15: a Carol chega"
+}
