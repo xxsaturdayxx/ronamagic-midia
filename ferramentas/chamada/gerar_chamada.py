@@ -80,7 +80,10 @@ def corpo(d, dados, W, y, grande, n_itens=2):
     s = 1.0 if not grande else 1.12
     etiqueta(d, 80, y, f'{dados["selo_tempo"]} · {dados["data_curta"]}')
     y += 130
-    d.text((80, y), "Magic × " + dados["adversario"], font=f(SORA, int(104 * s)), fill=BRANCO, anchor="lt")
+    tit, tam = "Magic × " + dados["adversario"], int(104 * s)
+    while tam > 60 and d.textlength(tit, font=f(SORA, tam)) > W - 160:
+        tam -= 2  # nome longo (ex.: Cavaliers no Story): encolhe até caber na margem
+    d.text((80, y), tit, font=f(SORA, tam), fill=BRANCO, anchor="lt")
     y += int(130 * s)
     d.text((80, y), "no Kia Center", font=f(SORA, int(72 * s)), fill=AMBAR, anchor="lt")
     y += int(120 * s)
