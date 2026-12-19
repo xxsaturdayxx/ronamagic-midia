@@ -88,7 +88,10 @@ def corpo(d, dados, W, y, grande, n_itens=2):
     d.text((80, y), "no Kia Center", font=f(SORA, int(72 * s)), fill=AMBAR, anchor="lt")
     y += int(120 * s)
     linha = f'{dados["data"]} · {dados["hora"]}'
-    d.text((80, y), linha, font=f(IS, int(36 * s)), fill=BRANCO, anchor="lt")
+    tl = int(36 * s)
+    while tl > 28 and d.textlength(linha, font=f(IS, tl)) > W - 160:
+        tl -= 1  # data longa (ex.: Segunda no Story): encolhe até caber na margem
+    d.text((80, y), linha, font=f(IS, tl), fill=BRANCO, anchor="lt")
     if dados.get("extra"):
         y += int(52 * s)
         d.text((80, y), dados["extra"], font=f(IR, int(34 * s)), fill=PRATA, anchor="lt")
