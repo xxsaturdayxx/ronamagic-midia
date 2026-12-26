@@ -1,0 +1,141 @@
+{
+ "titulo": [
+  "Que horas chegar",
+  "ao jogo da NBA?"
+ ],
+ "narracao": "tomada.mp3",
+ "palavras": "exemplo-palavras.json",
+ "voz_ia": true,
+ "credito": "Imagens: Orlando Magic",
+ "blocos": [
+  {
+   "legendas": [
+    [
+     "A que horas chegar"
+    ],
+    [
+     "ao jogo da NBA",
+     "ao jogo da /ˌɛn biː ˈeɪ/"
+    ],
+    [
+     "em Orlando?"
+    ],
+    [
+     "Não é na hora do jogo"
+    ]
+   ],
+   "cenas": [
+    "torcida-pulando",
+    [
+     "kia-noite",
+     2
+    ],
+    [
+     "mascote-barulho",
+     3
+    ]
+   ]
+  },
+  {
+   "legendas": [
+    [
+     "Os portões do Kia Center",
+     "Os portões do /ˈkiːə ˈsɛnər/"
+    ],
+    [
+     "costumam abrir"
+    ],
+    [
+     "uma hora antes"
+    ]
+   ],
+   "cenas": [
+    "kia-noite-foto",
+    "lugares-foto"
+   ]
+  },
+  {
+   "legendas": [
+    [
+     "Dá tempo de ver"
+    ],
+    [
+     "o aquecimento"
+    ],
+    [
+     "passar na loja"
+    ],
+    [
+     "e comprar o lanche"
+    ],
+    [
+     "sem a fila do intervalo"
+    ]
+   ],
+   "cenas": [
+    "aquecimento-criancas",
+    [
+     "loja-foto",
+     2
+    ],
+    [
+     "familia-pipoca",
+     3
+    ],
+    [
+     "intervalo-foto",
+     4
+    ]
+   ]
+  },
+  {
+   "legendas": [
+    [
+     "E ninguém perde"
+    ],
+    [
+     "a apresentação do time"
+    ],
+    [
+     "com a arena no escuro"
+    ]
+   ],
+   "cenas": [
+    "apresentacao-foto",
+    "arena-escura-foto"
+   ]
+  },
+  {
+   "legendas": [
+    [
+     "Jogo às sete?"
+    ],
+    [
+     "Esteja na porta às seis"
+    ]
+   ],
+   "cenas": [
+    "torcida-noite",
+    "mascote-salto"
+   ]
+  },
+  {
+   "legendas": [
+    [
+     "Ingressos em português: RonaMagic"
+    ]
+   ],
+   "final": true
+  }
+ ],
+ "final": {
+  "etiqueta": "PRÓXIMO JOGO EM CASA",
+  "titulo": "Magic × Grizzlies",
+  "linhas": [
+   "Domingo, 3 de janeiro, 18h (horário de Orlando)",
+   "Kids Night · portões por volta das 17h"
+  ],
+  "botao": "Ingressos em ronamagic.com",
+  "cena": "torcida-familia-foto"
+ }
+}
