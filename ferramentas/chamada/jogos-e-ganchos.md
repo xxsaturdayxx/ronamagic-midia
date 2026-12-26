@@ -11,6 +11,7 @@ Como usar:
 
 | Jogo | Adversário | Noite temática (oficial · em português) | Linha "extra" do card | Ganchos | Página em /jogos/ |
 |---|---|---|---|---|---|
+| dom 03/01 18h | Grizzlies | Kids Night · noite das crianças | Noite das crianças na NBA | card de 1/1 e Story de véspera de 2/1 já agendados com arte própria: falta só o Story "É HOJE" de 3/1 | memphis-grizzlies-2027-01-03 |
 | ter 05/01 19h | Clippers | sem tema | — | primeiro jogo de terça do ano · o "outro" time de Los Angeles, que só ganhou arena própria em 2024 | los-angeles-clippers-2027-01-05 |
 | qui 07/01 19h | Cavaliers | Mental Wellness Night · noite do bem-estar mental | Noite do bem-estar mental | o time que virou uma final perdendo por 3 a 1, em 2016 · preço em promoção (se o site ainda mostrar) | cleveland-cavaliers-2027-01-07 |
 | dom 10/01 18h | Thunder | First Responders Night · homenagem a bombeiros, policiais e socorristas | Homenagem a bombeiros e socorristas | campeão da NBA em 2025 · domingo às 18h: acaba cedo para quem tem criança ou voo na segunda | oklahoma-city-thunder-2027-01-10 |
