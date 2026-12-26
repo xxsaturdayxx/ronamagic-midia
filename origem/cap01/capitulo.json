@@ -1,0 +1,61 @@
+{
+ "capitulo": 1,
+ "narracao": "../narracao/cap01-narracao-nba.wav",
+ "duracao": 40.7,
+ "saida": "familia-silva-cap01.mp4",
+ "telas": [
+  {
+   "imagem": "01.jpg",
+   "inicio": 0,
+   "legenda": "Janeiro: Orlando!"
+  },
+  {
+   "imagem": "../telas/02.jpg",
+   "inicio": 4.06,
+   "legenda": "Noite livre: NBA."
+  },
+  {
+   "imagem": "../telas/03.jpg",
+   "inicio": 10.53,
+   "legenda": "Basquete? Eu vejo futebol na TV do hotel."
+  },
+  {
+   "imagem": "../telas/04.jpg",
+   "inicio": 16.14,
+   "legenda": "Um DRAGÃO, pai!"
+  },
+  {
+   "imagem": "../telas/05.jpg",
+   "inicio": 21.94,
+   "legenda": "Parque de dia, jogo às 19h."
+  },
+  {
+   "imagem": "../telas/06.jpg",
+   "inicio": 29.78,
+   "legenda": "3 × 1. Ingressos garantidos."
+  },
+  {
+   "imagem": "../telas/07.jpg",
+   "inicio": 32.9,
+   "legenda": "Essa noite vai mudar tudo."
+  }
+ ],
+ "final_inicio": 36.98,
+ "legenda_final": "Capítulo 2: a chegada",
+ "abertura": {
+  "pergunta": [
+   "Dá para ir ao parque",
+   "e à NBA no mesmo dia?"
+  ],
+  "foco": [
+   [
+    0.29,
+    0.325
+   ],
+   [
+    0.6,
+    0.41
+   ]
+  ]
+ }
+}

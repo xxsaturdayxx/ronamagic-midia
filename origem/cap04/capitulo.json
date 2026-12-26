@@ -1,0 +1,61 @@
+{
+ "capitulo": 4,
+ "narracao": "../narracao/narracao-final.mp3",
+ "duracao": 45.91,
+ "saida": "familia-silva-cap04.mp4",
+ "telas": [
+  {
+   "imagem": "01.jpg",
+   "inicio": 0.0,
+   "legenda": "Vou comprar pipoca!"
+  },
+  {
+   "imagem": "../telas/02.jpg",
+   "inicio": 6.1,
+   "legenda": "Intervalo: só 15 minutos"
+  },
+  {
+   "imagem": "../telas/03.jpg",
+   "inicio": 13.63,
+   "legenda": "Stuff, mascote desde 1989"
+  },
+  {
+   "imagem": "../telas/04.jpg",
+   "inicio": 20.72,
+   "legenda": "O Theo no grito!"
+  },
+  {
+   "imagem": "../telas/05.jpg",
+   "inicio": 27.1,
+   "legenda": "A festa é em cada pausa"
+  },
+  {
+   "imagem": "../telas/06.jpg",
+   "inicio": 34.04,
+   "legenda": "Voltou na hora errada…"
+  },
+  {
+   "imagem": "../telas/07.jpg",
+   "inicio": 37.83,
+   "legenda": "Perdeu o melhor. 3 × 1."
+  }
+ ],
+ "final_inicio": 41.28,
+ "legenda_final": "Capítulo 5: o Marcos vira torcedor",
+ "abertura": {
+  "pergunta": [
+   "Dá tempo de comprar",
+   "pipoca no intervalo?"
+  ],
+  "foco": [
+   [
+    0.61,
+    0.415
+   ],
+   [
+    0.73,
+    0.2
+   ]
+  ]
+ }
+}

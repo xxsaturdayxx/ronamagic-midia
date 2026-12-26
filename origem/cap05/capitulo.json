@@ -1,0 +1,61 @@
+{
+ "capitulo": 5,
+ "narracao": "../narracao/narracao-final.mp3",
+ "duracao": 54.63,
+ "saida": "familia-silva-cap05.mp4",
+ "telas": [
+  {
+   "imagem": "01.jpg",
+   "inicio": 0.0,
+   "legenda": "Faltam 2 minutos… será?"
+  },
+  {
+   "imagem": "../telas/02.jpg",
+   "inicio": 7.61,
+   "legenda": "Lucas, 12 anos, e a tia Nereida"
+  },
+  {
+   "imagem": "../telas/03.jpg",
+   "inicio": 17.87,
+   "legenda": "O relógio para a cada falta"
+  },
+  {
+   "imagem": "../telas/04.jpg",
+   "inicio": 26.09,
+   "legenda": "4 quartos de 12 min: 2h+ de jogo"
+  },
+  {
+   "imagem": "../telas/05.jpg",
+   "inicio": 32.48,
+   "legenda": "\"Defense!\""
+  },
+  {
+   "imagem": "../telas/06.jpg",
+   "inicio": 39.8,
+   "legenda": "O Marcos no grito!"
+  },
+  {
+   "imagem": "../telas/07.jpg",
+   "inicio": 45.33,
+   "legenda": "Quatro a zero!"
+  }
+ ],
+ "final_inicio": 50.37,
+ "legenda_final": "Capítulo 6: a volta para casa",
+ "abertura": {
+  "pergunta": [
+   "Quanto tempo dura",
+   "um jogo da NBA?"
+  ],
+  "foco": [
+   [
+    0.3,
+    0.365
+   ],
+   [
+    0.5,
+    0.49
+   ]
+  ]
+ }
+}

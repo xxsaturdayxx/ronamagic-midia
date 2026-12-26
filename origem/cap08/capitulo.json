@@ -1,0 +1,31 @@
+{
+ "capitulo": 8,
+ "telas": [
+  {
+   "inicio": 0,
+   "legenda": "Casaco? Em Orlando?",
+   "imagem": "01.jpg"
+  },
+  {
+   "inicio": 7.93
+  }
+ ],
+ "final_inicio": 48.23,
+ "legenda_final": "Capítulo 9: a loja da arena",
+ "abertura": {
+  "pergunta": [
+   "Faz frio dentro",
+   "da arena da NBA?"
+  ],
+  "foco": [
+   [
+    0.26,
+    0.3
+   ],
+   [
+    0.79,
+    0.31
+   ]
+  ]
+ }
+}

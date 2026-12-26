@@ -1,0 +1,65 @@
+{
+ "capitulo": 2,
+ "narracao": "../narracao/cap02-narracao-transfer.wav",
+ "quadro_cap1": "quadro-cap01.png",
+ "duracao": 49.92,
+ "saida": "familia-silva-cap02.mp4",
+ "telas": [
+  {
+   "imagem": "01.jpg",
+   "inicio": 0,
+   "legenda": "De madrugada, pesquisando…"
+  },
+  {
+   "imagem": "../telas-gemini/02.jpg",
+   "inicio": 5.9,
+   "legenda": "2 jogos em casa, 2 vitórias"
+  },
+  {
+   "imagem": "../telas-gemini/03.jpg",
+   "inicio": 16.95,
+   "legenda": "I-Drive ao centro: 20 a 30 min"
+  },
+  {
+   "imagem": "../telas-gemini/04.jpg",
+   "inicio": 26.86,
+   "legenda": "Mochila não entra!"
+  },
+  {
+   "imagem": "../telas-gemini/05.jpg",
+   "inicio": 31.48,
+   "legenda": "Portões: 1 h antes do jogo"
+  },
+  {
+   "imagem": "../telas-gemini/06.jpg",
+   "inicio": 37.52,
+   "legenda": "A primeira vista da quadra"
+  },
+  {
+   "imagem": "../telas-gemini/07.jpg",
+   "inicio": 40.68,
+   "legenda": "Ele estava sorrindo."
+  }
+ ],
+ "final_inicio": 45.57,
+ "legenda_final": "Capítulo 3: onde sentar",
+ "abertura": {
+  "pergunta": [
+   "Mochila entra",
+   "no jogo da NBA?"
+  ],
+  "foco": [
+   [
+    "02.jpg",
+    0.5,
+    0.44,
+    1.22
+   ],
+   [
+    0.53,
+    0.43,
+    1.7
+   ]
+  ]
+ }
+}

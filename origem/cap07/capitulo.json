@@ -1,0 +1,31 @@
+{
+ "capitulo": 7,
+ "telas": [
+  {
+   "inicio": 0,
+   "legenda": "Mais um jogo antes de voltar",
+   "imagem": "01.jpg"
+  },
+  {
+   "inicio": 7.83
+  }
+ ],
+ "final_inicio": 45.57,
+ "legenda_final": "Capítulo 8: o frio na arena",
+ "abertura": {
+  "pergunta": [
+   "Como pedir ingresso",
+   "da NBA em português?"
+  ],
+  "foco": [
+   [
+    0.26,
+    0.28
+   ],
+   [
+    0.65,
+    0.42
+   ]
+  ]
+ }
+}
