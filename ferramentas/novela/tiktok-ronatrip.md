@@ -4,7 +4,7 @@ Republicação da novela no @ronatriptours (Metricool, blogId 8073805), às ter�
 
 - Vídeos dos caps. 1 a 14: ramo `novela-tiktok-ronatrip` deste repositório (`familia-silva-capNN-ronatrip.mp4`), fora da main por causa do peso.
 - Do cap. 15 em diante: o mesmo mp4 da main que vai para Facebook e YouTube, porque a assinatura do cartão final passou a ser neutra ("Siga para não perder o próximo").
-- Próximo capítulo: use a próxima terça ou sábado livre depois da última linha da tabela e acrescente a linha aqui, no mesmo commit do capítulo.
+- Próximo capítulo: use a próxima terça ou sábado livre depois da última linha da tabela e, depois de agendar, acrescente a linha aqui (commit à parte, com o id e o uuid do post).
 - Legenda sem data, sem preço e sem "próximo jogo", porque o capítulo sai semanas depois do Facebook. Começa pela pergunta do capítulo, responde em uma ou duas frases, fecha com "Família Silva em Orlando, capítulo N. Tem novo toda terça e sábado." e "Personagens, cenários e voz gerados por IA." Até 3 hashtags, variando.
 - `tiktokData`: privacyOption PUBLIC_TO_EVERYONE, commercialContentOwnBrand true, isAigc true, title = a pergunta, photoCoverIndex 0.
 - Quem veta apaga o post no Metricool; não reagende capítulo apagado.
