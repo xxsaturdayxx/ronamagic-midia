@@ -18,10 +18,18 @@ dados.json (ver exemplo.json):
       "cenas":   ["mascote-bateria", ["loja-foto", 2]]   nomes do catalogo.json (ou o objeto completo).
                   ["nome", 2] faz a cena entrar junto com a legenda 2 do bloco (a primeira é a 0);
                   sem números, o bloco é dividido em partes iguais. Conte ~1 cena a cada 2 segundos.
+                  Com casa decimal, ["nome", 0.9], a cena entra tantos segundos depois do começo do bloco.
                   A primeira cena do vídeo tem de ser um VÍDEO, nunca foto parada.
       "final": true   no último bloco: mostra o cartão final em vez de cenas.
   "final": {"etiqueta": "...", "titulo": "...", "linhas": ["...", "..."], "botao": "..."}   sem preço
   "voz_ia": true                 false quando a voz for gravada pelo Rod (tira o selo de IA)
+  Opcionais, criados para as noites temáticas (ver 2027-01/brazil-night/dados.json):
+  "faixa": "texto"               etiqueta que fica no lugar do título depois que ele sai
+  "tema": {"etiqueta": "#009739", "etiqueta_texto": "#FFFFFF", "riscos": ["#009739", "#FFDF00"]}
+                                 cor das etiquetas e pinceladas no título e no cartão final
+  legenda com o texto da tela vazio, ["", "texto enviado à voz"]: não aparece (o título já diz a frase)
+  "legenda_y": 1230 num bloco    altura da legenda nesse bloco (padrão 872)
+  "estalo": true numa cena       o movimento começa rápido e termina devagar
   "credito": "Imagens: Orlando Magic"
 
 As pausas longas da narração são encurtadas sozinhas. Só material de material-oficial/ (parceiro) ou
@@ -161,6 +169,8 @@ def par(v, padrao):
 
 def imagem_da_cena(c, u):
     """u = 0..1 dentro da cena."""
+    if c.get("estalo"):
+        u = 1 - (1 - u) ** 4
     x, y, z = [a + (b - a) * u for a, b in (par(c.get("x"), 0.5), par(c.get("y"), 0.5),
                                             par(c.get("zoom"), 1.0 if "video" in c else [1.0, 1.1]))]
     if "video" in c:
@@ -202,6 +212,25 @@ def degrade(im, y0, y1, a0, a1):
     im.alpha_composite(Image.fromarray(g))
 
 
+def pincel(im, p0, p1, larg, cor, semente=1):
+    """Pincelada seca de p0 a p1: cerdas irregulares, falhando mais perto do fim."""
+    r = np.random.default_rng(semente); e = 2
+    dx, dy = p1[0] - p0[0], p1[1] - p0[1]; comp = float(np.hypot(dx, dy)); L, B = int(comp * e), int(larg * e)
+    ruido = lambda a, b: cv2.resize(r.random((max(2, a), max(4, b))).astype(np.float32), (B, L), interpolation=cv2.INTER_CUBIC)
+    cerda = .62 * ruido(3, int(B / (2.6 * e))) + .38 * ruido(int(L / (55 * e)) + 2, int(B / (1.6 * e)))
+    u = np.linspace(0, 1, L, dtype=np.float32)[:, None]; v = np.linspace(-1, 1, B, dtype=np.float32)[None, :]
+    ponta = ruido(1, int(B / (3.2 * e)))
+    corte = .20 + .52 * np.clip((u - .50) / .50, 0, 1) ** 1.7 + .30 * np.clip(np.abs(v) - .80, 0, 1) / .20
+    m = np.clip((cerda - corte) * 9, 0, 1) * np.clip((u - .05 * ponta) * 60, 0, 1) * np.clip((1 - .16 * ponta - u) * 60, 0, 1)
+    rgb = [int(cor.lstrip("#")[k:k + 2], 16) for k in (0, 2, 4)]
+    faixa = np.zeros((L, B, 4), np.uint8); faixa[..., :3] = rgb; faixa[..., 3] = (m * 255).astype(np.uint8)
+    f = Image.fromarray(faixa).rotate(float(np.degrees(np.arctan2(dx, dy))), Image.BICUBIC, expand=True)
+    f = f.resize((max(1, f.width // e), max(1, f.height // e)), Image.LANCZOS)
+    c = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    c.paste(f, (int((p0[0] + p1[0]) / 2 - f.width / 2), int((p0[1] + p1[1]) / 2 - f.height / 2)))
+    im.alpha_composite(c)
+
+
 def caber(d, texto, arquivo, tam, largura):
     f = fonte(arquivo, tam)
     while d.textlength(texto, font=f) > largura and tam > 30:
@@ -211,22 +240,38 @@ def caber(d, texto, arquivo, tam, largura):
 
 def camadas(dados, linhas):
     L = {}
+    tema = dados.get("tema") or {}; riscos = tema.get("riscos")
+    cor_et, cor_tx = tema.get("etiqueta", AMBAR), tema.get("etiqueta_texto", AZUL)
+    altura = {l[0]: b["legenda_y"] for b in dados["blocos"] if "legenda_y" in b for l in b["legendas"]}
 
     def topo(im, d):
         degrade(im, 0, 520, 205, 0); logo(d, 70, 235, .82)
         d.text((W - 70, 215), dados.get("credito", "Imagens: Orlando Magic"), font=fonte(inter("Regular"), 24), fill=PRATA, anchor="rs")
 
     def titulo(im, d):
+        if riscos:
+            pincel(im, (74, 556), (600, 540), 26, riscos[0], 3); pincel(im, (74, 590), (470, 578), 18, riscos[1], 8)
+            d = ImageDraw.Draw(im)
         for k, (t, cor) in enumerate(zip(dados["titulo"], (BRANCO, AMBAR))):
             d.text((70, 300 + k * 104), t, font=caber(d, t, SORA, 92, W - 140), fill=cor, anchor="lt", stroke_width=3, stroke_fill=AZUL)
+
+    def faixa(im, d):
+        f = caber(d, dados["faixa"], inter("Bold"), 40, W - 200); lw = d.textlength(dados["faixa"], font=f) + 64
+        d.rounded_rectangle([70, 296, 70 + lw, 368], 36, fill=cor_et); d.text((102, 332), dados["faixa"], font=f, fill=cor_tx, anchor="lm")
 
     def selo(im, d):
         d.text((70, 1545), "Voz de Rod gerada por IA", font=fonte(inter("Medium"), 24), fill=BRANCO, anchor="ls", stroke_width=2, stroke_fill=AZUL)
 
     def fim(im, d):
         c = dados["final"]; degrade(im, 620, 1010, 0, 250); d.rectangle([0, 1010, W, H], fill=AZUL)
+        if riscos:
+            for k, (a, b, l) in enumerate([((800, 1040), (1150, 690), 74), ((905, 1060), (1190, 775), 46)]):
+                pincel(im, a, b, l, riscos[k], 11 + k)
+            for k, (a, b, l) in enumerate([((830, 1960), (1130, 1735), 70), ((700, 1960), (900, 1810), 34)]):
+                pincel(im, a, b, l, riscos[k], 21 + k)
+            d = ImageDraw.Draw(im)
         fe = fonte(inter("Bold"), 40); lw = d.textlength(c["etiqueta"], font=fe) + 64
-        d.rounded_rectangle([70, 860, 70 + lw, 932], 36, fill=AMBAR); d.text((102, 896), c["etiqueta"], font=fe, fill=AZUL, anchor="lm")
+        d.rounded_rectangle([70, 860, 70 + lw, 932], 36, fill=cor_et); d.text((102, 896), c["etiqueta"], font=fe, fill=cor_tx, anchor="lm")
         d.text((70, 966), c["titulo"], font=caber(d, c["titulo"], SORA, 98, W - 140), fill=BRANCO, anchor="lt")
         y = 1100; fl = min((caber(d, t, inter("SemiBold"), 46, W - 140) for t in c.get("linhas", [])), key=lambda f: f.size, default=None)
         for t in c.get("linhas", []):
@@ -242,10 +287,16 @@ def camadas(dados, linhas):
     L["topo"], L["titulo"], L["fim"] = camada(topo), camada(titulo), camada(fim)
     if dados.get("voz_ia", True):
         L["selo"] = camada(selo)
+    if dados.get("faixa"):
+        L["faixa"] = camada(faixa)
     for _, t, _, _ in linhas:
+        if not t:
+            continue
+
         def leg(im, d, t=t):
             f = caber(d, t, SORA, 78, W - 200); lw = max(d.textlength(t, font=f) + 90, 700); x = (W - lw) / 2
-            d.rounded_rectangle([x, 872, x + lw, 1030], 34, fill=BRANCO); d.text((W / 2, 951), t, font=f, fill=AZUL, anchor="mm")
+            y = altura.get(t, 872)
+            d.rounded_rectangle([x, y, x + lw, y + 158], 34, fill=BRANCO); d.text((W / 2, y + 79), t, font=f, fill=AZUL, anchor="mm")
         L["leg:" + t] = camada(leg)
     return L
 
@@ -271,7 +322,8 @@ def main(caminho, saida, so_quadros):
     for b, bloco in enumerate(blocos[:-1]):
         lista = [c if isinstance(c, list) else [c, None] for c in bloco["cenas"]]
         legs = [l for l in linhas if l[0] == b]; passo = (inicio[b + 1] - inicio[b]) / len(lista)
-        entra = [inicio[b] if k == 0 else (inicio[b] + k * passo if n is None else legs[n][2] - .06) for k, (_, n) in enumerate(lista)]
+        entra = [inicio[b] if k == 0 else inicio[b] + k * passo if n is None else inicio[b] + n if isinstance(n, float)
+                 else legs[n][2] - .06 for k, (_, n) in enumerate(lista)]
         for k, (c, _) in enumerate(lista):
             c = dict(cat.get(c) or pare("cena fora do catálogo: %s" % c)) if isinstance(c, str) else dict(c)
             a, z = entra[k], (entra + [inicio[b + 1]])[k + 1]
@@ -297,10 +349,12 @@ def main(caminho, saida, so_quadros):
         por(f, L["topo"])
         if t < fim_titulo:
             por(f, L["titulo"])
+        elif "faixa" in L:
+            por(f, L["faixa"])
         if "selo" in L:
             por(f, L["selo"])
         atual = [l for l in linhas if l[2] - .04 <= t]
-        if atual and (t < atual[-1][3] + .3):
+        if atual and atual[-1][1] and (t < atual[-1][3] + .3):
             por(f, L["leg:" + atual[-1][1]])
         return f
 

@@ -1,0 +1,309 @@
+{
+ "titulo": [
+  "Tem um DA SILVA",
+  "na NBA"
+ ],
+ "faixa": "NOITE DO BRASIL · QUI 28/1 · 19h",
+ "tema": {
+  "etiqueta": "#009739",
+  "etiqueta_texto": "#FFFFFF",
+  "riscos": [
+   "#009739",
+   "#FFDF00"
+  ]
+ },
+ "narracao": "narracao.mp3",
+ "palavras": "palavras.json",
+ "voz_ia": true,
+ "credito": "Imagens: Orlando Magic",
+ "blocos": [
+  {
+   "legendas": [
+    [
+     "",
+     "Tem um da Silva na /ˌɛn biː ˈeɪ/!"
+    ]
+   ],
+   "cenas": [
+    {
+     "foto": "2027-01/brazil-night/da-silva-costas.jpg",
+     "x": 0.547,
+     "y": [
+      0.325,
+      0.305
+     ],
+     "zoom": [
+      1.72,
+      2.2
+     ],
+     "estalo": true,
+     "o_que_e": "costas do Tristan da Silva: DA SILVA 23"
+    }
+   ]
+  },
+  {
+   "legendas": [
+    [
+     "É o Tristan",
+     "É o /ˈtrɪstən/,"
+    ]
+   ],
+   "legenda_y": 1360,
+   "cenas": [
+    {
+     "foto": "tristan-tourism-partner2.jpg",
+     "x": [
+      0.55,
+      0.54
+     ],
+     "y": [
+      0.28,
+      0.27
+     ],
+     "zoom": [
+      1.62,
+      1.72
+     ],
+     "o_que_e": "rosto do Tristan da Silva"
+    }
+   ]
+  },
+  {
+   "legendas": [
+    [
+     "camisa 23 do Magic",
+     "camisa vinte e três do /ˈmædʒɪk/,"
+    ]
+   ],
+   "cenas": [
+    {
+     "foto": "tristan-tourism-partner2.jpg",
+     "x": 0.552,
+     "y": [
+      0.3,
+      0.3
+     ],
+     "zoom": [
+      1.27,
+      1.36
+     ],
+     "o_que_e": "Tristan da Silva com a camisa MAGIC 23"
+    }
+   ]
+  },
+  {
+   "legendas": [
+    [
+     "filho de brasileiro"
+    ]
+   ],
+   "legenda_y": 1360,
+   "cenas": [
+    {
+     "foto": "tristan-tourism-partner.jpeg",
+     "x": [
+      0.6,
+      0.62
+     ],
+     "y": [
+      0.32,
+      0.36
+     ],
+     "zoom": [
+      1.5,
+      1.2
+     ],
+     "estalo": true,
+     "o_que_e": "enterrada do Tristan da Silva"
+    }
+   ]
+  },
+  {
+   "legendas": [
+    [
+     "E todo janeiro",
+     "E todo janeiro,"
+    ],
+    [
+     "o time dele faz"
+    ],
+    [
+     "a noite do Brasil",
+     "a noite do Brasil:"
+    ]
+   ],
+   "legenda_y": 1360,
+   "cenas": [
+    "torcida-noite",
+    [
+     {
+      "foto": "2027-01/brazil-night/noite-do-brasil.jpg",
+      "x": 0.5,
+      "y": 0.5,
+      "zoom": [
+       1.0,
+       1.07
+      ],
+      "o_que_e": "jogador do Magic com a bandeira do Brasil (slide oficial)"
+     },
+     2
+    ]
+   ]
+  },
+  {
+   "legendas": [
+    [
+     "música ao vivo",
+     "música ao vivo,"
+    ],
+    [
+     "show"
+    ],
+    [
+     "e comida brasileira",
+     "e comida brasileira,"
+    ],
+    [
+     "dentro da arena",
+     "dentro da arena."
+    ]
+   ],
+   "cenas": [
+    "bateria-show",
+    [
+     "intervalo-foto",
+     0.86
+    ],
+    [
+     "familia-pipoca",
+     2
+    ],
+    [
+     "arena-cheia-foto",
+     3
+    ]
+   ]
+  },
+  {
+   "legendas": [
+    [
+     "Dessa vez é contra",
+     "Dessa vez é contra"
+    ],
+    [
+     "o Chicago",
+     "o /ʃɪˈkɑːɡoʊ/,"
+    ],
+    [
+     "do técnico brasileiro"
+    ],
+    [
+     "Tiago Splitter",
+     "Tiago Splitter."
+    ]
+   ],
+   "cenas": [
+    "apresentacao-foto",
+    [
+     "torcida-quadra-foto",
+     1
+    ],
+    [
+     "arena-escura-foto",
+     2
+    ]
+   ]
+  },
+  {
+   "legendas": [
+    [
+     "Quinta, 28 de janeiro",
+     "Quinta, vinte e oito de janeiro,"
+    ],
+    [
+     "19h, horário de Orlando",
+     "sete da noite."
+    ]
+   ],
+   "cenas": [
+    "kia-noite",
+    [
+     "torcida-pulando",
+     1
+    ]
+   ]
+  },
+  {
+   "legendas": [
+    [
+     "Ingressos em português: RonaMagic",
+     "Ingressos em português: RonaMagic."
+    ]
+   ],
+   "final": true
+  }
+ ],
+ "final": {
+  "etiqueta": "BRAZIL NIGHT · QUI 28/1",
+  "titulo": "Magic × Bulls",
+  "linhas": [
+   "Quinta, 28 de janeiro, 19h (horário de Orlando)",
+   "Kia Center · música, show e comida brasileira"
+  ],
+  "botao": "Ingressos em ronamagic.com",
+  "cena": "torcida-familia-foto"
+ },
+ "cards": {
+  "preco": "31",
+  "titulo": [
+   "Noite do Brasil",
+   "na NBA"
+  ],
+  "jogo": "Magic × Bulls · 19h (horário de Orlando)",
+  "local": "Kia Center · música ao vivo, show e comida brasileira",
+  "pecas": {
+   "feed": {
+    "tamanho": [
+     1080,
+     1350
+    ],
+    "etiqueta": "BRAZIL NIGHT · QUINTA, 28 DE JANEIRO",
+    "foto": "2027-01/brazil-night/da-silva-costas.jpg",
+    "recorte": [
+     1575,
+     135,
+     1227
+    ],
+    "texto": 662
+   },
+   "story-amanha": {
+    "tamanho": [
+     1080,
+     1920
+    ],
+    "etiqueta": "AMANHÃ · BRAZIL NIGHT",
+    "foto": "tristan-tourism-partner2.jpg",
+    "recorte": [
+     0,
+     0,
+     1638
+    ],
+    "texto": 985
+   },
+   "story-hoje": {
+    "tamanho": [
+     1080,
+     1920
+    ],
+    "etiqueta": "É HOJE · BRAZIL NIGHT",
+    "foto": "tristan-tourism-partner.jpeg",
+    "recorte": [
+     0,
+     0,
+     5758
+    ],
+    "texto": 985
+   }
+  }
+ }
+}
