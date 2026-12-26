@@ -41,5 +41,21 @@
     }
   ],
   "final_inicio": 38.42,
-  "legenda_final": "Capítulo 15: a Carol chega"
+  "legenda_final": "Capítulo 15: a Carol chega",
+  "abertura": {
+    "pergunta": [
+      "Como chega o",
+      "ingresso da NBA?"
+    ],
+    "foco": [
+      [
+        0.55,
+        0.3
+      ],
+      [
+        0.24,
+        0.45
+      ]
+    ]
+  }
 }

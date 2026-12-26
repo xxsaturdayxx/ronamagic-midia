@@ -41,5 +41,21 @@
     }
   ],
   "final_inicio": 44.41,
-  "legenda_final": "Capítulo 14: cadê o papel?"
+  "legenda_final": "Capítulo 14: cadê o papel?",
+  "abertura": {
+    "pergunta": [
+      "E se o lugar que",
+      "escolhi for vendido?"
+    ],
+    "foco": [
+      [
+        0.52,
+        0.42
+      ],
+      [
+        0.3,
+        0.365
+      ]
+    ]
+  }
 }
