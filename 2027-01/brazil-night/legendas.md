@@ -2,16 +2,18 @@
 
 Jogo: quinta, 28/01/2027, 19h (horário de Orlando), Magic × Chicago Bulls, Kia Center. Página: ronamagic.com/jogos/chicago-bulls-2027-01-28
 
-## Calendário (horário de Orlando)
+## Calendário (horário de Orlando), aprovado pelo Rod em 26/12/2026
 
-| Quando | Peça | Onde |
-|---|---|---|
-| qua 13/01, 19h | `brazil-night-reel.mp4` (25 s) | Facebook e YouTube da RonaMagic; TikTok @ronatriptours |
-| ter 26/01, 12h | `brazil-night-feed.jpg` | Facebook da RonaMagic |
-| qua 27/01, 20h05 | `brazil-night-story-amanha.jpg` | Story do Facebook da RonaMagic |
-| qui 28/01, 10h | `brazil-night-story-hoje.jpg` | Story do Facebook da RonaMagic |
+| Quando | Peça | Onde | Situação |
+|---|---|---|---|
+| qua 13/01, 19h | `brazil-night-reel.mp4` (25 s) | Facebook da RonaMagic | agendado, 487273360 |
+| qua 13/01, 19h | `brazil-night-reel.mp4` | YouTube da RonaMagic | agendado, 487273383 |
+| qua 13/01, 19h | `brazil-night-reel.mp4` | TikTok @ronatriptours | agendado, 487273403 |
+| ter 26/01, 12h | `brazil-night-feed.jpg` | Facebook da RonaMagic | a tarefa diária agenda no dia |
+| qua 27/01, 20h05 | `brazil-night-story-amanha.jpg` | Story do Facebook da RonaMagic | a tarefa diária agenda no dia |
+| qui 28/01, 10h | `brazil-night-story-hoje.jpg` | Story do Facebook da RonaMagic | a tarefa diária agenda no dia |
 
-O card e os dois Stories ocupam os horários de sempre das chamadas e entram no lugar da arte padrão.
+O card e os dois Stories ocupam os horários de sempre das chamadas e entram no lugar da arte padrão, com o preço lido no dia.
 
 ## Conferir no dia de cada post
 

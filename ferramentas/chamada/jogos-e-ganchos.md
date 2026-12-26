@@ -8,6 +8,7 @@ Como usar:
 - Fato de jogador ou técnico atual ("conferir no dia") só entra se a fonte do dia confirmar que ele continua no time. História do adversário vem do texto "Conheça o…" da página do jogo no site.
 - Etiqueta âmbar do card: com tema, `selo_tempo` = "QUINTA 28/1" e `data_curta` = o nome oficial em maiúsculas ("BRAZIL NIGHT"); sem tema, `selo_tempo` = "TERÇA" e `data_curta` = "5/1". Nos Stories, `selo_tempo` = "AMANHÃ" ou "É HOJE" e `data_curta` = o tema ou a data.
 - Promoção só é citada se o site mostrar "Promoção" nesse jogo no dia.
+- Jogo com pasta de arte própria (hoje, só a Brazil Night): card, Stories e texto vêm da pasta, com o preço lido no dia, e o gerador padrão não é usado.
 
 | Jogo | Adversário | Noite temática (oficial · em português) | Linha "extra" do card | Ganchos | Página em /jogos/ |
 |---|---|---|---|---|---|
@@ -18,7 +19,7 @@ Como usar:
 | ter 19/01 19h | Warriors | Martin Luther King Jr. Celebration · homenagem a Martin Luther King Jr. | Homenagem a Martin Luther King Jr. | Gui Santos, brasileiro, joga no Warriors (conferir no dia) · o time que mudou o basquete com a bola de três | golden-state-warriors-2027-01-19 |
 | sex 22/01 19h | Trail Blazers | sem tema | — | sexta à noite, antes do fim de semana de parque · a torcida que lotou a casa por mais de 800 jogos seguidos | portland-trail-blazers-2027-01-22 |
 | dom 24/01 18h | Rockets | sem tema | — | o time da cidade da NASA · Hakeem Olajuwon, bicampeão, era goleiro de futebol na adolescência · domingo às 18h | houston-rockets-2027-01-24 |
-| qui 28/01 19h | Bulls | Brazil Night · a noite do Brasil na NBA | A noite do Brasil na NBA | música ao vivo, apresentações e comida brasileira (página do Magic) · Tiago Splitter, técnico brasileiro do Chicago (conferir no dia) · o time de Michael Jordan | chicago-bulls-2027-01-28 |
+| qui 28/01 19h | Bulls | Brazil Night · a noite do Brasil na NBA | A noite do Brasil na NBA | card, Stories e texto próprios prontos em `2027-01/brazil-night/` (ler `legendas.md`), no lugar da arte padrão e nos mesmos horários · música ao vivo, apresentações e comida brasileira (página do Magic) · Tiago Splitter, técnico brasileiro do Chicago (conferir no dia) · o time de Michael Jordan | chicago-bulls-2027-01-28 |
 | dom 31/01 18h | Nets | India Day · dia da cultura indiana | Dia da cultura indiana | domingo às 18h, último jogo do mês · o time que vendeu Julius Erving para pagar a entrada na NBA | brooklyn-nets-2027-01-31 |
 | ter 02/02 19h | Pelicans | Magic on the Yard · homenagem às universidades historicamente negras | Homenagem às universidades negras | um dos clubes mais novos da NBA, de Nova Orleans | new-orleans-pelicans-2027-02-02 |
 | sex 12/02 19h | Heat | sem tema | — | duelo da Flórida: Orlando × Miami · Shaquille O'Neal começou em Orlando e foi campeão em Miami | miami-heat-2027-02-12 |
