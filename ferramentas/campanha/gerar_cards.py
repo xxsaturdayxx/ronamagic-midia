@@ -2,11 +2,11 @@
 """Card de feed (1080x1350) e Stories (1080x1920) de um jogo com noite temática, com as cores da noite.
 
 Uso (da raiz do clone do ronamagic-midia):
-  python3 -B ferramentas/campanha/gerar_cards.py 2027-01/brazil-night/dados.json saida/ [--preco 31] [--so feed]
+  python3 -B ferramentas/campanha/gerar_cards.py 2027-01/brazil-night/dados.json saida/ [--preco 31] [--so feed] [--titulo "linha 1|linha 2"]
 
 Lê a parte "cards" do dados.json da campanha (modelo: 2027-01/brazil-night/dados.json). O vídeo da mesma campanha sai
 do mesmo arquivo com ferramentas/guia/gerar_guia.py. "--preco" troca o preço sem mexer no arquivo: use o "a partir de"
-lido no site no dia. Sai uma imagem por peça (feed.jpg, story-amanha.jpg, ...) e folha.jpg, para conferir.
+lido no site no dia. "--titulo" troca o título do mesmo jeito (ex.: o astro que está na foto foi vetado). Sai uma imagem por peça (feed.jpg, story-amanha.jpg, ...) e folha.jpg, para conferir.
 
 "cards": {
   "preco": "31",
@@ -16,6 +16,7 @@ lido no site no dia. Sai uma imagem por peça (feed.jpg, story-amanha.jpg, ...) 
   "pecas": {"feed": {"tamanho": [1080, 1350], "etiqueta": "...", "foto": "arquivo", "recorte": [x0, y0, largura], "texto": 676}}
 }
 "recorte" é na foto original, em pixels: canto de cima à esquerda e a largura que ocupa os 1080 do card.
+Uma peça pode ter o seu próprio "titulo": ["linha 1", "linha 2"], quando a foto já diz o título geral.
 "texto" é a altura em que a etiqueta começa. Só foto de material-oficial/ ou material-proprio/, com o crédito que o script põe.
 Nos Stories, nada de texto antes de 250 nem depois de 1660: é onde ficam os botões do aplicativo.
 """
@@ -51,7 +52,7 @@ def card(cfg, p, tema, preco):
     d = ImageDraw.Draw(im)
     d.text((W - 64, 292 if story else 84), "Foto: Orlando Magic", font=fonte(inter("Medium"), 24), fill=BRANCO, anchor="rs", stroke_width=2, stroke_fill=AZUL)
     d.rounded_rectangle([64, y, 64 + lw, y + 66], 33, fill=tema.get("etiqueta", AMBAR)); d.text((94, y + 33), p["etiqueta"], font=fe, fill=tema.get("etiqueta_texto", AZUL), anchor="lm")
-    y += 94; t1, t2 = cfg["titulo"]
+    y += 94; t1, t2 = p.get("titulo") or cfg["titulo"]
     d.text((64, y), t1, font=caber(d, t1, SORA, 96, W - 128), fill=BRANCO, anchor="lt"); y += 108
     d.text((64, y), t2, font=caber(d, t2, SORA, 96, 560), fill=AMBAR, anchor="lt")
     d.text((W - 64, y + 2), "a partir de", font=fonte(inter("Medium"), 30), fill=PRATA, anchor="rt")
@@ -70,12 +71,14 @@ def card(cfg, p, tema, preco):
 
 
 if __name__ == "__main__":
-    a = argparse.ArgumentParser(); a.add_argument("dados"); a.add_argument("saida"); a.add_argument("--preco"); a.add_argument("--so")
+    a = argparse.ArgumentParser(); a.add_argument("dados"); a.add_argument("saida"); a.add_argument("--preco"); a.add_argument("--so"); a.add_argument("--titulo")
     a = a.parse_args(); d = json.load(open(a.dados, encoding="utf-8")); cfg = d["cards"]; os.makedirs(a.saida, exist_ok=True)
     preco = a.preco or cfg["preco"]; feitas = []
     for nome, p in cfg["pecas"].items():
         if a.so and nome != a.so:
             continue
+        if a.titulo:
+            p["titulo"] = [s.strip() for s in a.titulo.split("|")]
         im = card(cfg, p, d.get("tema") or {}, preco); im.save(os.path.join(a.saida, nome + ".jpg"), quality=93, subsampling=0); feitas.append(im)
         print("ok", nome, im.size, "US$", preco)
     minis = [i.resize((int(i.width * 900 / i.height), 900), Image.LANCZOS) for i in feitas]

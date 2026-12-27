@@ -1,0 +1,331 @@
+{
+ "titulo": [
+  "TEM BRASILEIRO",
+  "NO TIME DELE"
+ ],
+ "titulo_faixa": {
+  "y": 1120,
+  "altura": 316,
+  "cor": "#FFD200",
+  "texto": "#0B1F4B",
+  "fio": "#009739"
+ },
+ "faixa": "WARRIORS EM ORLANDO · TER 19/1 · 19h",
+ "tema": {
+  "etiqueta": "#FFD200",
+  "etiqueta_texto": "#0B1F4B",
+  "riscos": [
+   "#FFD200",
+   "#009739"
+  ]
+ },
+ "narracao": "narracao.mp3",
+ "palavras": "palavras.json",
+ "voz_ia": true,
+ "credito": "Imagens: Orlando Magic",
+ "blocos": [
+  {
+   "legendas": [
+    [
+     "",
+     "Tem um brasileiro no time do /ˈstɛfən ˈkɜːri/!"
+    ]
+   ],
+   "cenas": [
+    {
+     "video": "2027-01/warriors/abertura.mp4",
+     "de": 0.0,
+     "ate": 2.77,
+     "x": 0.5,
+     "o_que_e": "camisa 30 do Warriors sorrindo (vídeo oficial de turismo do Magic)"
+    }
+   ]
+  },
+  {
+   "legendas": [
+    [
+     "",
+     "É o Gui Santos,"
+    ],
+    [
+     "de Brasília",
+     "de Brasília,"
+    ]
+   ],
+   "legenda_y": 1290,
+   "cenas": [
+    {
+     "foto": "2027-01/warriors/gui-santos.jpg",
+     "x": 0.5,
+     "y": 0.47,
+     "zoom": [
+      1.14,
+      1.0
+     ],
+     "estalo": true,
+     "o_que_e": "cartaz GUI SANTOS 15"
+    }
+   ]
+  },
+  {
+   "legendas": [
+    [
+     "que virou titular"
+    ],
+    [
+     "do Warriors",
+     "do /ˈwɔːriərz/"
+    ],
+    [
+     "em dezembro",
+     "em dezembro."
+    ]
+   ],
+   "cenas": [
+    "apresentacao-foto",
+    [
+     "torcida-quadra-foto",
+     1
+    ]
+   ]
+  },
+  {
+   "legendas": [
+    [
+     "E o Warriors",
+     "E o /ˈwɔːriərz/"
+    ],
+    [
+     "só vem a Orlando"
+    ],
+    [
+     "uma vez na temporada",
+     "uma vez na temporada:"
+    ]
+   ],
+   "cenas": [
+    "kia-noite",
+    [
+     "arena-cheia-foto",
+     2
+    ]
+   ]
+  },
+  {
+   "legendas": [
+    [
+     "Terça, 19 de janeiro",
+     "terça, dezenove de janeiro,"
+    ],
+    [
+     "19h, horário de Orlando",
+     "sete da noite,"
+    ],
+    [
+     "contra o Magic",
+     "contra o /ˈmædʒɪk/."
+    ]
+   ],
+   "cenas": [
+    "torcida-noite",
+    [
+     {
+      "foto": "tourism_fans-pic.jpeg",
+      "x": [
+       0.3,
+       0.34
+      ],
+      "y": 0.5,
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "o_que_e": "torcida batendo palma"
+     },
+     1
+    ],
+    [
+     {
+      "video": "tourism-partner-15-second-video_english.mp4",
+      "de": 5.87,
+      "ate": 6.26,
+      "x": [
+       0.58,
+       0.6
+      ],
+      "o_que_e": "jogador 22 do Magic vibrando"
+     },
+     2
+    ]
+   ],
+   "legenda_y": 1290
+  },
+  {
+   "legendas": [
+    [
+     "Em novembro",
+     "Em novembro,"
+    ],
+    [
+     "eles precisaram"
+    ],
+    [
+     "da prorrogação"
+    ],
+    [
+     "para ganhar",
+     "para ganhar."
+    ]
+   ],
+   "legenda_y": 1330,
+   "cenas": [
+    {
+     "video": "2027-01/warriors/enterrada.mp4",
+     "de": 0.0,
+     "ate": 1.78,
+     "x": 0.5,
+     "o_que_e": "enterrada do Magic contra o Warriors (vídeo oficial)"
+    },
+    [
+     {
+      "video": "tourism-partner-15-second-video_english.mp4",
+      "de": 7.25,
+      "ate": 7.68,
+      "x": 0.52,
+      "o_que_e": "jogador 5 do Magic comemorando"
+     },
+     2
+    ],
+    [
+     "mascote-foto",
+     3
+    ]
+   ]
+  },
+  {
+   "legendas": [
+    [
+     "Chegue uma hora antes"
+    ],
+    [
+     "e veja o aquecimento",
+     "e veja o aquecimento."
+    ]
+   ],
+   "cenas": [
+    "kia-noite-foto",
+    [
+     {
+      "video": "tourism-partner-30-second-video_portuguese.mp4",
+      "de": 1.15,
+      "ate": 1.62,
+      "x": [
+       0.545,
+       0.635
+      ],
+      "o_que_e": "jogador do Magic entrando em quadra e cumprimentando crianças"
+     },
+     1
+    ],
+    [
+     "torcida-pompom",
+     2.25
+    ]
+   ]
+  },
+  {
+   "legendas": [
+    [
+     "Ingressos em português: RonaMagic",
+     "Ingressos em português: RonaMagic."
+    ]
+   ],
+   "final": true
+  }
+ ],
+ "final": {
+  "etiqueta": "WARRIORS EM ORLANDO · TER 19/1",
+  "titulo": "Magic × Warriors",
+  "linhas": [
+   "Terça, 19 de janeiro, 19h (horário de Orlando)",
+   "Kia Center · a escalação sai no dia do jogo"
+  ],
+  "botao": "Ingressos em ronamagic.com",
+  "cena": "torcida-familia-foto"
+ },
+ "cards": {
+  "preco": "66",
+  "titulo": [
+   "Gui Santos e Curry",
+   "em Orlando"
+  ],
+  "jogo": "Magic × Warriors · 19h (horário de Orlando)",
+  "local": "Kia Center · a escalação sai no dia do jogo",
+  "pecas": {
+   "feed": {
+    "tamanho": [
+     1080,
+     1350
+    ],
+    "etiqueta": "TERÇA, 19 DE JANEIRO",
+    "foto": "2027-01/warriors/camisa-30.jpg",
+    "recorte": [
+     560,
+     330,
+     860
+    ],
+    "texto": 662
+   },
+   "story-amanha": {
+    "tamanho": [
+     1080,
+     1920
+    ],
+    "etiqueta": "AMANHÃ · TERÇA, 19/1",
+    "foto": "2027-01/warriors/gui-santos-story.jpg",
+    "recorte": [
+     0,
+     0,
+     1300
+    ],
+    "texto": 985,
+    "titulo": [
+     "O Warriors do Curry",
+     "joga em Orlando"
+    ]
+   },
+   "story-hoje": {
+    "tamanho": [
+     1080,
+     1920
+    ],
+    "etiqueta": "É HOJE · 19/1",
+    "foto": "2027-01/warriors/enterrada.jpg",
+    "recorte": [
+     470,
+     215,
+     960
+    ],
+    "texto": 985
+   },
+   "feed-sem-curry": {
+    "tamanho": [
+     1080,
+     1350
+    ],
+    "etiqueta": "TERÇA, 19 DE JANEIRO",
+    "titulo": [
+     "O Warriors joga",
+     "em Orlando"
+    ],
+    "foto": "2027-01/warriors/gui-santos-feed.jpg",
+    "recorte": [
+     0,
+     0,
+     1300
+    ],
+    "texto": 662
+   }
+  }
+ }
+}

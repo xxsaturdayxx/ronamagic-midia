@@ -27,8 +27,13 @@ dados.json (ver exemplo.json):
   "faixa": "texto"               etiqueta que fica no lugar do título depois que ele sai
   "tema": {"etiqueta": "#009739", "etiqueta_texto": "#FFFFFF", "riscos": ["#009739", "#FFDF00"]}
                                  cor das etiquetas e pinceladas no título e no cartão final
+  "titulo_faixa": {"y": 1120, "altura": 330, "cor": "#FFD200", "texto": "#0B1F4B", "fio": "#009739"}
+                                 título numa faixa de lado a lado, com o centro na altura "y": para quando
+                                 há um rosto no alto do quadro (ver 2027-01/warriors/dados.json)
   legenda com o texto da tela vazio, ["", "texto enviado à voz"]: não aparece (o título já diz a frase)
   "legenda_y": 1230 num bloco    altura da legenda nesse bloco (padrão 872)
+                                 As cenas do Tourism-Family-Fun (mascote-salto, mascote-bateria, bateria-show,
+                                 crianca-ombros) têm um letreiro em inglês que só a legenda na altura padrão cobre.
   "estalo": true numa cena       o movimento começa rápido e termina devagar
   "credito": "Imagens: Orlando Magic"
 
@@ -249,6 +254,15 @@ def camadas(dados, linhas):
         d.text((W - 70, 215), dados.get("credito", "Imagens: Orlando Magic"), font=fonte(inter("Regular"), 24), fill=PRATA, anchor="rs")
 
     def titulo(im, d):
+        fx = dados.get("titulo_faixa")
+        if fx:                                          # de lado a lado, um pouco inclinada
+            alt = fx.get("altura", 330); m = 60; f = Image.new("RGBA", (W + 4 * m, alt + 4 * m), (0, 0, 0, 0)); df = ImageDraw.Draw(f)
+            df.rectangle([0, 2 * m - 16, f.width, 2 * m + alt + 16], fill=fx.get("fio", cor_tx)); df.rectangle([0, 2 * m, f.width, 2 * m + alt], fill=fx.get("cor", cor_et))
+            n = len(dados["titulo"]); ft = min((caber(df, s, SORA, 124, W - 130) for s in dados["titulo"]), key=lambda x: x.size); passo = alt / (n + .12)
+            for k, s in enumerate(dados["titulo"]):
+                df.text((f.width / 2, 2 * m + alt / 2 + (k - (n - 1) / 2) * passo), s, font=ft, fill=fx.get("texto", cor_tx), anchor="mm")
+            f = f.rotate(fx.get("giro", 1.6), Image.BICUBIC); im.paste(f, (-2 * m, int(fx["y"] - alt / 2 - 2 * m)), f)
+            return
         if riscos:
             pincel(im, (74, 556), (600, 540), 26, riscos[0], 3); pincel(im, (74, 590), (470, 578), 18, riscos[1], 8)
             d = ImageDraw.Draw(im)
@@ -265,8 +279,9 @@ def camadas(dados, linhas):
     def fim(im, d):
         c = dados["final"]; degrade(im, 620, 1010, 0, 250); d.rectangle([0, 1010, W, H], fill=AZUL)
         if riscos:
+            sobe = 170 if 70 + d.textlength(c["titulo"], font=caber(d, c["titulo"], SORA, 98, W - 140)) > 790 else 0   # título comprido
             for k, (a, b, l) in enumerate([((800, 1040), (1150, 690), 74), ((905, 1060), (1190, 775), 46)]):
-                pincel(im, a, b, l, riscos[k], 11 + k)
+                pincel(im, (a[0], a[1] - sobe), (b[0], b[1] - sobe), l, riscos[k], 11 + k)
             for k, (a, b, l) in enumerate([((830, 1960), (1130, 1735), 70), ((700, 1960), (900, 1810), 34)]):
                 pincel(im, a, b, l, riscos[k], 21 + k)
             d = ImageDraw.Draw(im)
