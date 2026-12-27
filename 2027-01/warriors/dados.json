@@ -70,22 +70,33 @@
   {
    "legendas": [
     [
-     "que virou titular"
+     "",
+     "que no Natal"
     ],
     [
-     "do Warriors",
-     "do /ˈwɔːriərz/"
+     "",
+     "fez dezessete pontos"
     ],
     [
-     "em dezembro",
-     "em dezembro."
+     "como titular",
+     "como titular."
     ]
    ],
    "cenas": [
-    "apresentacao-foto",
+    {
+     "foto": "2027-01/warriors/dezessete-pontos.jpg",
+     "x": 0.5,
+     "y": 0.47,
+     "zoom": [
+      1.16,
+      1.0
+     ],
+     "estalo": true,
+     "o_que_e": "cartaz 17 PONTOS no jogo de Natal"
+    },
     [
      "torcida-quadra-foto",
-     1
+     2
     ]
    ]
   },
