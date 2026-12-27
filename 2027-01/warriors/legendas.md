@@ -2,16 +2,18 @@
 
 Jogo: terça, 19/01/2027, 19h (horário de Orlando), Magic × Golden State Warriors, Kia Center. Página: ronamagic.com/jogos/golden-state-warriors-2027-01-19
 
-## Calendário proposto (horário de Orlando). Falta o sim do Rod: nada daqui está agendado
+## Calendário (horário de Orlando), aprovado pelo Rod em 26/12/2026
 
-| Quando | Peça | Onde |
-|---|---|---|
-| qua 06/01, 19h | `warriors-reel.mp4` (25 s) | Facebook da RonaMagic |
-| qua 06/01, 19h | `warriors-reel.mp4` | YouTube da RonaMagic |
-| qua 06/01, 19h | `warriors-reel.mp4` | TikTok @ronatriptours |
-| dom 17/01, 12h | `warriors-feed.jpg` | Facebook da RonaMagic |
-| seg 18/01, 20h05 | `warriors-story-amanha.jpg` | Story do Facebook da RonaMagic |
-| ter 19/01, 10h | `warriors-story-hoje.jpg` | Story do Facebook da RonaMagic |
+| Quando | Peça | Onde | Situação |
+|---|---|---|---|
+| qua 06/01, 19h | `warriors-reel.mp4` (25 s) | Facebook da RonaMagic | agendado, 487699837 |
+| qua 06/01, 19h | `warriors-reel.mp4` | YouTube da RonaMagic | agendado, 487699849 |
+| qua 06/01, 19h | `warriors-reel.mp4` | TikTok @ronatriptours | agendado, 487699871 |
+| dom 17/01, 12h | `warriors-feed.jpg` | Facebook da RonaMagic | a tarefa diária agenda no dia |
+| seg 18/01, 20h05 | `warriors-story-amanha.jpg` | Story do Facebook da RonaMagic | a tarefa diária agenda no dia |
+| ter 19/01, 10h | `warriors-story-hoje.jpg` | Story do Facebook da RonaMagic | a tarefa diária agenda no dia |
+
+Uma conferência automática roda em 06/01 às 8h40, antes do vídeo: preço, Gui Santos e Curry.
 
 O card e os dois Stories ocupam os horários de sempre das chamadas e entram no lugar da arte padrão, com o preço lido no dia.
 
