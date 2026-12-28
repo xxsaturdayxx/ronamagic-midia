@@ -1,0 +1,62 @@
+{
+  "capitulo": 16,
+  "narracao": "../narracao/narracao-final.mp3",
+  "duracao": 52.68,
+  "saida": "familia-silva-cap16.mp4",
+  "telas": [
+    {
+      "imagem": "../telas/01.jpg",
+      "inicio": 0.0,
+      "legenda": "Vaga na porta? Na hora?"
+    },
+    {
+      "imagem": "../telas/02.jpg",
+      "inicio": 8.24,
+      "legenda": "Reserva até 17h da véspera"
+    },
+    {
+      "imagem": "../telas/03.jpg",
+      "inicio": 17.24,
+      "legenda": "Vale o dia, sem reentrada"
+    },
+    {
+      "imagem": "../telas/04.jpg",
+      "inicio": 23.43,
+      "legenda": "Plano B: garagens do centro"
+    },
+    {
+      "imagem": "../telas/05.jpg",
+      "inicio": 32.72,
+      "legenda": "Estacionou, foi a pé"
+    },
+    {
+      "imagem": "../telas/06.jpg",
+      "inicio": 38.9,
+      "legenda": "Três a um, de novo"
+    },
+    {
+      "imagem": "../telas/07.jpg",
+      "inicio": 45.88,
+      "legenda": "Lá dentro, enfim"
+    }
+  ],
+  "final_inicio": 48.38,
+  "legenda_final": "Capítulo 17: o primeiro jogo",
+  "abertura": {
+    "pergunta": [
+      "Onde estacionar no",
+      "jogo da NBA?"
+    ],
+    "foco": [
+      [
+        0.38,
+        0.29,
+        1.3
+      ],
+      [
+        0.73,
+        0.36
+      ]
+    ]
+  }
+}
