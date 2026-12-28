@@ -25,3 +25,5 @@ Republicação da novela no @ronatriptours (Metricool, blogId 8073805), às ter�
 | 12 | ter 02/02/2027 | Precisa pagar na hora de pedir o ingresso? | 487088971 | -6989712168207759589 |
 | 13 | sáb 06/02/2027 | E se o lugar que escolhi for vendido? | 487089004 | 433604231720487952 |
 | 14 | ter 09/02/2027 | Como chega o ingresso da NBA? | 487089066 | 5041220762328057438 |
+| 15 | sáb 13/02/2027 | Bolsa de bebê entra no jogo da NBA? | 489102345 | -5003392113788894192 |
+| 16 | ter 16/02/2027 | Onde estacionar no jogo da NBA? | 489102374 | -2329557635605838205 |
