@@ -7,7 +7,7 @@ Jogo: quinta, 28/01/2027, 19h (horário de Orlando), Magic × Chicago Bulls, Kia
 | Quando | Peça | Onde | Situação |
 |---|---|---|---|
 | qua 13/01, 19h | `brazil-night-reel.mp4` (25 s) | Facebook da RonaMagic | agendado, 487273360 |
-| qua 13/01, 19h | `brazil-night-reel.mp4` | YouTube da RonaMagic | agendado, 487273383 |
+| qua 13/01, 12h | `brazil-night-reel.mp4` | YouTube da RonaMagic | agendado, 498716289 |
 | qua 13/01, 19h | `brazil-night-reel.mp4` | TikTok @ronatriptours | agendado, 487273403 |
 | ter 26/01, 12h | `brazil-night-feed.jpg` | Facebook da RonaMagic | a tarefa diária agenda no dia |
 | qua 27/01, 20h05 | `brazil-night-story-amanha.jpg` | Story do Facebook da RonaMagic | a tarefa diária agenda no dia |

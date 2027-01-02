@@ -7,7 +7,7 @@ Jogo: terça, 19/01/2027, 19h (horário de Orlando), Magic × Golden State Warri
 | Quando | Peça | Onde | Situação |
 |---|---|---|---|
 | qua 06/01, 19h | `warriors-reel.mp4` (25 s) | Facebook da RonaMagic | agendado, 487699837 |
-| qua 06/01, 19h | `warriors-reel.mp4` | YouTube da RonaMagic | agendado, 487699849 |
+| qua 06/01, 12h | `warriors-reel.mp4` | YouTube da RonaMagic | agendado, 498716277 |
 | qua 06/01, 19h | `warriors-reel.mp4` | TikTok @ronatriptours | agendado, 487699871 |
 | dom 17/01, 12h | `warriors-feed.jpg` | Facebook da RonaMagic | a tarefa diária agenda no dia |
 | seg 18/01, 20h05 | `warriors-story-amanha.jpg` | Story do Facebook da RonaMagic | a tarefa diária agenda no dia |
